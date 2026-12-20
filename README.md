@@ -4,9 +4,11 @@ Thank you for using **Tasmee3 (تسميع)**, a free and ad-free Quran recitatio
 
 ## Contact & Support
 - **Email:** mohamedhu350@gmail.com
+- **Phone / WhatsApp:** +201061053905
 - **Bug Reports & Feature Requests:** [Open an Issue](https://github.com/Mohamed-Hussien10/tasmee3-support/issues)
 
 ## الدعم الفني (العربية)
 للاستفسارات أو الإبلاغ عن أي مشكلة في تطبيق **تسميع**، يرجى التواصل عبر:
-- **البريد الإلكتروني:** mohamedhu350@gmail.com
+- **البريد الإلكترونmohamedhu350@gmail.com
+- **الهاتف / واتساب:** 201061053905+
 - **الإبلاغ عن مشكلة:** عبر قسم [Issues](https://github.com/Mohamed-Hussien10/tasmee3-support/issues)
